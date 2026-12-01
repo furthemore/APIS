@@ -78,7 +78,7 @@ jobs:
           chmod 700 "${RUNNER_TEMP}/git-askpass"
 
       - name: Install uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
         with:
           python-version: '3.14'
           enable-cache: true
@@ -136,7 +136,7 @@ jobs:
             --files "${files[@]}"
 
       - name: Autocommit fixes
-        uses: stefanzweifel/git-auto-commit-action@4a55954c782fc1ea30b9056cd3e7a2b40ca8887d  # v7.2.0
+        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c  # v7.2.1
         with:
           commit_message: "style: apply pre-commit fixes"
         env:
