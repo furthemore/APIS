@@ -34,7 +34,7 @@ jobs:
           persist-credentials: false
 
       - name: Run actionlint, zizmor, and ghalint
-        uses: ne-sachirou/lint-gha-reviewdog@46ec1ff5e185ed4ef4c5ad62ad533e5df22b878d  # v0.0.12
+        uses: ne-sachirou/lint-gha-reviewdog@c4f93fc0d4856cc4124c352b9c182a55af2e80f7  # v0.0.16
         with:
           github_token: ${{ github.token }}
           toolset: all
