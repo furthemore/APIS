@@ -215,7 +215,6 @@ def manualDiscount(request):
     raise NotImplementedError
 
 
-@cache_page(60 * 5)
 @staff_member_required
 def basicBadges(request):
     event = Event.objects.get(default=True)
@@ -271,7 +270,6 @@ def basicBadges(request):
     )
 
 
-@cache_page(60 * 5)
 @staff_member_required
 def vipBadges(request):
     default_event = Event.objects.get(default=True)
