@@ -59,9 +59,8 @@ jobs:
         push: true
         tags: ${{ steps.meta.outputs.tags }}
         labels: ${{ steps.meta.outputs.labels }}
-        cache-from: |
-          type=registry,ref=ghcr.io/furthemore/apis:latest
-          type=registry,ref=ghcr.io/furthemore/apis:production
+        cache-from: type=gha
+        cache-to: type=gha,mode=max
         build-args: |
           SENTRY_RELEASE=${{ github.sha }}
 
