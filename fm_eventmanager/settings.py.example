@@ -245,7 +245,7 @@ MFA_ADAPTER = "allauth.mfa.adapter.DefaultMFAAdapter"
 LOGIN_REDIRECT_URL = "admin:index"
 
 MAINTENANCE_MODE_IGNORE_ADMIN_SITE = True
-MAINTENANCE_MODE_IGNORE_URLS = ("^/accounts/",)
+MAINTENANCE_MODE_IGNORE_URLS = ("^/accounts/", "^/healthcheck$")
 
 INTERNAL_IPS = ['127.0.0.1']
 
