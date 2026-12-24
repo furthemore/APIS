@@ -2,9 +2,9 @@ from django.conf import settings
 from django.contrib import admin
 from django.db import connection
 from django.http import HttpResponse, JsonResponse
+from django.urls import include, path, re_path
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_GET
-from django.urls import include, path, re_path
 from django.views.generic import RedirectView
 
 admin.autodiscover()
@@ -20,7 +20,6 @@ def healthcheck(request):
     except Exception:
         return JsonResponse({"status": "error"}, status=503)
     return JsonResponse({"status": "ok"})
-
 
 
 urlpatterns = [
