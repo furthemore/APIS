@@ -97,6 +97,10 @@ The following was tested on a fresh installation of Ubuntu 20.04.
     git clone https://github.com/furthemore/APIS.git
     cd APIS
     uv sync
+    source .venv/bin/activate
+
+    # Create local settings before running any Django commands
+    cp fm_eventmanager/settings.py.devel fm_eventmanager/settings.py
 
     # Create a development database server
     python manage.py make_db
@@ -104,8 +108,7 @@ The following was tested on a fresh installation of Ubuntu 20.04.
     # Start the development database server
     python manage.py start_db
 
-    # Review your settings, including the database settings from the output from make_db.
-    cp fm_eventmanager/settings.py.devel fm_eventmanager/settings.py
+    # In fm_eventmanager/settings.py, replace the DATABASES block with the one printed by make_db.
 
     python manage.py migrate
     python manage.py createsuperuser
