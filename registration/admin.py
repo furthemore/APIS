@@ -971,9 +971,17 @@ class BadgeInline(NestedTabularInline):
 
 class BadgeResource(resources.ModelResource):
     badge_level = fields.Field()
+    attendee__displayname = fields.Field()
 
     def dehydrate_badge_level(self, badge):
         return badge.effectiveLevel()
+
+    def dehydrate_attendee__displayname(self, badge):
+        if badge.attendee is None:
+            return ""
+        else:
+            return badge.attendee.getFirst()
+
 
     class Meta:
         model = Badge
@@ -983,6 +991,7 @@ class BadgeResource(resources.ModelResource):
             "printed",
             "badge_level",
             "registeredDate",
+            "attendee__displayname",
             "attendee__firstName",
             "attendee__lastName",
             "attendee__address1",
@@ -1005,6 +1014,7 @@ class BadgeResource(resources.ModelResource):
             "event__name",
             "badge_level",
             "registeredDate",
+            "attendee__displayname",
             "attendee__firstName",
             "attendee__lastName",
             "attendee__address1",

@@ -603,6 +603,24 @@ class AdminTestCase(TestCase):
         self.event.save()
 
 
+class TestBadgeResource(AdminTestCase):
+    def export_display_name(self, attendee):
+        badge = Badge.objects.create(event=self.event, attendee=attendee)
+        dataset = admin.BadgeResource().export(Badge.objects.filter(pk=badge.pk))
+        return dataset.dict[0]["attendee__displayname"]
+
+    def test_export_with_preferred_name(self):
+        attendee = Attendee.objects.create(**TEST_ATTENDEE_ARGS, preferredName="t")
+        self.assertEqual(self.export_display_name(attendee), "t")
+
+    def test_export_without_preferred_name(self):
+        attendee = Attendee.objects.create(**TEST_ATTENDEE_ARGS, preferredName="")
+        self.assertEqual(self.export_display_name(attendee), attendee.firstName)
+
+    def test_export_without_attendee(self):
+        self.assertEqual(self.export_display_name(None), "")
+
+
 class TestDealerAdmin(AdminTestCase):
     def setUp(self):
         super().setUp()
