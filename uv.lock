@@ -136,7 +136,7 @@ requires-dist = [
     { name = "respx", specifier = ">=0.22.0" },
     { name = "sentry-sdk", specifier = ">=2.66.1" },
     { name = "soupsieve", specifier = ">=2.9.2" },
-    { name = "squareup", specifier = "==46.1.0.20261118" },
+    { name = "squareup", specifier = "==47.0.0.20261216" },
     { name = "uvicorn", specifier = ">=0.52.1" },
     { name = "uvicorn-worker", specifier = ">=0.4.0" },
 ]
@@ -144,7 +144,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "coveralls", specifier = ">=4.1.0" },
-    { name = "django-debug-toolbar", specifier = ">=7.0,<8.1" },
+    { name = "django-debug-toolbar", specifier = ">=7.0,<9.1" },
     { name = "django-types", specifier = ">=0.24.0" },
     { name = "ruff", specifier = ">=0.16.2" },
     { name = "werkzeug", specifier = ">=3.1.5" },
@@ -593,15 +593,15 @@ mfa = [
 
 [[package]]
 name = "django-debug-toolbar"
-version = "8.0.0"
+version = "9.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
     { name = "sqlparse" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4f/3d/aa093a841f32837311538e7952f5548b1a9c605a5aba5395163fbc54ac59/django_debug_toolbar-8.0.0.tar.gz", hash = "sha256:cae32d3e441e608f39f3f1ca6b3f028c38d5d04d74c98d8ab96d46022dee3163", size = 1239141, upload-time = "2026-09-01T18:27:56.934Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/49/90/91043d8e14961dba49968f832437058b3992ac6a630c71456a722a7c1517/django_debug_toolbar-9.0.0.tar.gz", hash = "sha256:d9a4cef937196542421425470d5b2c27227c0639f3820ce8e8823ce6884a3a40", size = 1262158, upload-time = "2026-12-07T23:13:19.89Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/22/bd/ffd3f171940c58cca7971d1e5b81d6ab67b85a9569fe9d9fe13f7fbd1c99/django_debug_toolbar-8.0.0-py3-none-any.whl", hash = "sha256:329dfd6e1c26d9b4501a5cc69294c8bb734206ccb1bd36e96afc4d14128b630a", size = 437877, upload-time = "2026-09-01T18:27:55.018Z" },
+    { url = "https://files.pythonhosted.org/packages/19/18/bfe002ddf93603b176928dfff2480bd7fc73960eea9e8bdb6daefbd6e858/django_debug_toolbar-9.0.0-py3-none-any.whl", hash = "sha256:dd4c46764442f2f0f6df4cc82bd115c49f7c7b5fedbd3173d5cb65f5af34b0b7", size = 445387, upload-time = "2026-12-07T23:13:18.355Z" },
 ]
 
 [[package]]
@@ -1751,7 +1751,7 @@ wheels = [
 
 [[package]]
 name = "squareup"
-version = "46.1.0.20261118"
+version = "47.0.0.20261216"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -1759,9 +1759,9 @@ dependencies = [
     { name = "pydantic-core" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b2/9c/f67c113208ed6fb444ac1c725cae44939ca82de68fec36d1e01830e48eda/squareup-46.1.0.20261118.tar.gz", hash = "sha256:07438d2691b97cb0731ae5642d5ade1b8bf6ec5fa533ede0a77409688b38ea11", size = 832950, upload-time = "2026-11-18T19:44:38.321Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b3/b4/9ee1cd76f8b2026aaad896d399413647dd9bae3e4bd84a7c0049924689bf/squareup-47.0.0.20261216.tar.gz", hash = "sha256:51cecbe29cf561259f2893a17bab8180f4cbb3d30277b12b03f9f1fa14579c91", size = 833537, upload-time = "2026-12-14T18:19:15.552Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/51/e8/36672675ffbc876a35d3594dc2a9bf8989cc06e9dbbd3def3391816a2b35/squareup-46.1.0.20261118-py3-none-any.whl", hash = "sha256:480d3581a74bb35c32a4f9da12ce757bc5433a62a7a7b10eba46b87ed4a2b4fd", size = 2323170, upload-time = "2026-11-18T19:44:36.509Z" },
+    { url = "https://files.pythonhosted.org/packages/73/cd/920bd8df6d453d2a7f9db9a223bccd1b95e6aa9a1e28299a82698b7ee3ed/squareup-47.0.0.20261216-py3-none-any.whl", hash = "sha256:fb458ed5c46a5b0a49cb710230c868c50879aec046ffa8d1858854e2e332995f", size = 2323746, upload-time = "2026-12-14T18:19:14.081Z" },
 ]
 
 [[package]]
